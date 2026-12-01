@@ -1,7 +1,7 @@
 # Exp-5: Speed-Control-Of-Dc-Motor-Using-Pwm
 
-### Name: Shailesh S S
-### Reg No.: 212225040397
+### Name: ASHFAK N
+### Reg No.: 212225230022
 
 ## Aim:
 To control the speed of DC Motor using Pulse Width Modulation (PWM).
